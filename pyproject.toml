@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nikocraft"
+version = "1.0.0"
+description = "Nikocraft Python Library"
+readme = { file = "README.md", content-type = "text/markdown" }
+requires-python = ">=3.13,<4"
+license = "MIT"
+authors = [
+    { name = "Nikogenia", email = "info@nikogenia.de" },
+]
+keywords = [
+    "python",
+    "pygame",
+    "utils",
+    "framework",
+    "development",
+]
+classifiers = [
+    "Development Status :: 7 - Inactive",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Games/Entertainment",
+    "Topic :: Utilities",
+]
+
+dependencies = [
+    "pygame-ce~=2.5.8",
+]
+
+[project.optional-dependencies]
+cv = [
+    "opencv-python",
+]
+
+[project.urls]
+Homepage = "https://github.com/Nikogenia/Python-Nikocraft"
+Source = "https://github.com/Nikogenia/Python-Nikocraft"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nikocraft"]

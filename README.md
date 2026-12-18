@@ -1,30 +1,37 @@
 # Nikocraft
 A python library with general utils and a pygame framework
 
+WARNING: This library is not maintained anymore and shouldn't be used in production.
+It is only used as legacy dependency for the Makerspace Arcade.
+No support is provided for any other use case.
 
 ### Installation
 
 Install via pip \
 `pip install nikocraft`
 
-
 ### Usage
 
 Import the library (alias `nc` recommended) \
 `import nikocraft as nc`
 
-*Tutorial is coming soon*
-
+A reference is not available. Please refer to the source.
 
 ### Build
 
 Clone the repository \
-`git clone https://github.com/Nikocraft123/Python-Nikocraft.git`
+`git clone https://github.com/Nikogenia/Python-Nikocraft.git`
 
-Execute the setup.py \
-`python ./setup.py sdist bdist_wheel`
+Install dependencies \
+`uv sync`
 
-The wheel file is now available in `./dist`
+Build package \
+`uv build`
 
+Validate metadata \
+`uv run --with twine twine check dist/*`
 
-**NIKOCRAFT © 2023**
+Publish package \
+`uv publish`
+
+**Nikogenia © 2026**

@@ -1,6 +1,6 @@
 # Credits
-VERSION = "0.0.4"
-AUTHOR = "Nikocraft"
+VERSION = "1.0.0"
+AUTHOR = "Nikogenia"
 
 # Window
 DEFAULT_WIDTH = 1000
